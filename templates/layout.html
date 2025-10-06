@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask Form Page</title>
+
+    <!-- Link to your separated CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <h2>Room Reservation</h2>
+    </header>
+
+    <!-- Main Body (center content area) -->
+    <div class="main-body">
+        {% block body %}
+        {% endblock %}
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        &copy; 2025 Flask Form Demo. All rights reserved.
+    </footer>
+
+</body>
+</html>

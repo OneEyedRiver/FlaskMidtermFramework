@@ -1,0 +1,77 @@
+{% extends 'layout.html' %}
+
+{% block body %}
+  <div class="form-card">
+    <form method="POST">
+        {{ form.hidden_tag() }}
+
+
+
+
+<!-- Combo Box -->
+        <div class="form-grid">
+            <div>
+                {{ form.room.label(class="form-label") }}
+                {{ form.room(class="form-control") }}
+            </div>
+<!-- Combo Box -->
+
+
+            <div>
+                {{ form.noDays.label(class="form-label") }}
+                {{ form.noDays(class="form-control") }}
+            </div>
+        </div>
+
+
+
+
+
+
+
+<!-- Check Boxes -->
+        <div class="form-checklist">
+            {{ form.eb() }} {{ form.eb.label }}<br>
+            {{ form.wifi() }} {{ form.wifi.label }}<br>
+            {{ form.cb() }} {{ form.cb.label }}<br>
+        </div><br>
+<!-- Check Boxes -->
+
+
+
+
+
+
+
+<!-- Radio Button -->
+        <div class="form-discount">
+            {% for i in form.discount %}
+                <p>{{ i() }} {{ i.label.text }}</p>
+            {% endfor %}
+        </div><br>
+<!-- Radio Button -->
+
+
+
+
+
+
+
+<!-- Enter -->
+        {{ form.enter(class="btn-submit") }}<br><br>
+<!-- Enter -->
+
+
+
+        {{ form.total.label(class="form-label") }}
+
+
+
+
+
+
+        
+        {{ form.total(class="form-control") }}
+    </form>
+  </div>
+{% endblock %}
